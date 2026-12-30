@@ -13,7 +13,7 @@ Built during work experience at NatWest Group, July 2026. This is a prototype fo
 | Video | Length | Shows |
 |---|---|---|
 | [Full walkthrough](videos/fiducia-demo.mp4) | 1:57 | Sign-up, conversation, score, breakdown and CSV export, using a made-up profile |
-| [Accessibility](videos/accessibility.mov) | 0:39 | High contrast theme, dyslexia-friendly font, read-aloud |
+| [Accessibility](videos/accessibility-demo.mp4) | 0:39 | High contrast theme, dyslexia-friendly font, read-aloud |
 
 ## Why it is built this way
 
