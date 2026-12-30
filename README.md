@@ -4,16 +4,16 @@ A credit risk calculator that runs entirely on your own machine. A local AI coll
 
 Built during work experience at NatWest Group, July 2026. This is a prototype for learning, not financial advice.
 
-[![FIDUCIA demo: the assistant asks for details, then the results page shows the score and its breakdown](readme_media/demo.gif)](videos/fiducia-demo.mp4)
+[![FIDUCIA demo: the assistant asks for details, then the results page shows the score and its breakdown](readme_media/demo.gif)](videos/fiducia-demo.mp4?raw=true)
 
-**[Watch the full demo (2 minutes)](videos/fiducia-demo.mp4)**
+**[Download the full demo](videos/fiducia-demo.mp4?raw=true)** (2 minutes, 2 MB)
 
 ## Demo videos
 
 | Video | Length | Shows |
 |---|---|---|
-| [Full walkthrough](videos/fiducia-demo.mp4) | 1:57 | Sign-up, conversation, score, breakdown and CSV export, using a made-up profile |
-| [Accessibility](videos/accessibility-demo.mp4) | 0:39 | High contrast theme, dyslexia-friendly font, read-aloud |
+| [Full walkthrough](videos/fiducia-demo.mp4?raw=true) | 1:57 | Sign-up, conversation, score, breakdown and CSV export, using a made-up profile |
+| [Accessibility](videos/accessibility-demo.mp4?raw=true) | 0:39 | High contrast theme, dyslexia-friendly font, read-aloud |
 
 ## Why it is built this way
 
